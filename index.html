@@ -94,12 +94,12 @@ svg.i{width:20px;height:20px;flex:none}
 .nav.solid{box-shadow:0 1px 0 var(--line),0 10px 30px -20px rgba(83,59,22,.25)}
 .nav .wrap{display:flex;align-items:center;justify-content:space-between;height:80px;gap:20px}
 .logo img{height:44px;width:auto}
-.menu{display:flex;gap:26px;font-family:var(--title);font-size:.8rem;letter-spacing:.12em;text-transform:uppercase;font-weight:500;color:var(--brown)}
+.menu{display:flex;gap:22px;font-family:var(--title);font-size:.8rem;letter-spacing:.12em;text-transform:uppercase;font-weight:500;color:var(--brown)}
 .menu a{position:relative;padding:6px 0;white-space:nowrap}
 .menu a::after{content:"";position:absolute;left:0;bottom:0;width:100%;height:1.5px;background:var(--coral);transform:scaleX(0);transform-origin:right;transition:transform .4s var(--ease)}
 .menu a:hover{color:var(--coral)}
 .menu a:hover::after{transform:scaleX(1);transform-origin:left}
-.nav .btn{padding:11px 22px;font-size:.84rem}
+.nav .btn{padding:11px 22px;font-size:.84rem;white-space:nowrap}
 .burger{display:none;width:44px;height:44px;border:0;background:transparent;cursor:pointer}
 .burger span{display:block;width:24px;height:2px;background:var(--brown);margin:5px auto}
 .mobile{position:fixed;inset:0;background:#fff;z-index:60;display:flex;flex-direction:column;padding:24px;transform:translateX(100%);transition:transform .5s var(--ease)}
@@ -157,6 +157,22 @@ svg.i{width:20px;height:20px;flex:none}
 .band .track span::after{content:"♡";color:var(--coral);font-size:1.1rem}
 .band .track .q{font-family:var(--script);text-transform:none;letter-spacing:0;font-size:1.45rem;font-weight:500}
 @keyframes mq{to{transform:translateX(-50%)}}
+
+/* Paso 1: fechas de los cursillos */
+.paso1{background:var(--blush);position:relative;overflow:hidden}
+.p1-grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(30px,5vw,70px);align-items:center}
+.p1-form{display:flex;gap:10px;margin-top:24px;background:#fff;border:1px solid var(--line);border-radius:999px;padding:7px;box-shadow:0 22px 50px -24px rgba(83,59,22,.4);max-width:600px}
+.p1-form input{flex:1;min-width:0;border:0;outline:none;background:transparent;padding:10px 16px;font-size:.95rem;color:var(--ink)}
+.p1-form input+input{border-left:1px solid var(--line)}
+.p1-form .btn{white-space:nowrap;padding:13px 22px}
+.p1-note{font-size:.8rem;color:var(--muted);margin-top:12px}
+.p1-fotos{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.p1-fotos figure{position:relative;border-radius:18px;overflow:hidden;aspect-ratio:4/5;box-shadow:var(--shadow)}
+.p1-fotos figure:nth-child(even){transform:translateY(26px)}
+.p1-fotos img{width:100%;height:100%;object-fit:cover;transition:transform 1s var(--ease)}
+.p1-fotos figure:hover img{transform:scale(1.06)}
+.p1-fotos figcaption{position:absolute;left:10px;right:10px;bottom:10px;background:rgba(255,255,255,.92);color:var(--brown);font-size:.72rem;font-weight:500;padding:6px 10px;border-radius:10px}
+@media (max-width:860px){.p1-grid{grid-template-columns:1fr}.p1-form{flex-direction:column;border-radius:20px}.p1-form input+input{border-left:0;border-top:1px solid var(--line)}.p1-form .btn{justify-content:center}.p1-fotos figure:nth-child(even){transform:none}}
 
 /* Galería de decoración */
 .gal-sec{background:#fff}
@@ -429,7 +445,7 @@ footer a:hover{color:var(--coral)}
   <div class="wrap">
     <a href="#" class="logo" aria-label="tu Matrimonio, inicio"><img src="https://static.wixstatic.com/media/c27dd5_adde11f06ec845d092e74f43e8acc02e~mv2.png/v1/crop/x_1700,y_1420,w_3050,h_505/fill/w_600,h_99,al_c,q_95,enc_auto/logo.png" alt="tu Matrimonio.com.co" width="266" height="44"></a>
     <nav class="menu" aria-label="Principal">
-      <a href="#cursillo">Cursillo</a>
+      <a href="#fechas">Fechas del cursillo</a>
       <a href="#cheques">Cheques regalo</a>
       <a href="/directorio">Directorio</a>
       <a href="#awards">Wedding Awards</a>
@@ -472,29 +488,11 @@ footer a:hover{color:var(--coral)}
         <span class="l2"><span class="w"><span>tu Matrimonio</span></span></span>
         <span class="l3"><span class="w"><span>se construye</span></span> <span class="w"><span>para toda la vida</span></span></span>
       </h1>
-      <p class="sub h-in" style="transition-delay:.7s"><a href="#registro" class="sub-q">¿Quieres conocer las fechas de los cursillos y sus parroquias autorizadas?</a> Inscríbete al Club de Novias, recibe cheques regalo de empresas selectas y encuentra a los mejores proveedores de Medellín en un solo lugar.</p>
+      <p class="sub h-in" style="transition-delay:.7s"><a href="#fechas" class="sub-q">¿Quieres conocer las fechas de los cursillos y sus parroquias autorizadas?</a> Inscríbete al Club de Novias, recibe cheques regalo de empresas selectas y encuentra a los mejores proveedores de Medellín en un solo lugar.</p>
       <div class="ctas h-in" style="transition-delay:.85s">
         <a href="#registro" class="btn btn-coral">Inscríbete al Club de Novias <svg class="i"><use href="#i-arrow"/></svg></a>
         <a href="#cheques" class="btn btn-line">Ver mis cheques regalo</a>
       </div>
-      <form class="search h-in" id="search" role="search" style="transition-delay:1s">
-        <label><span>¿Qué buscas?</span>
-          <select id="s-cat">
-            <option value="recepcion">Lugar de recepción</option>
-            <option value="ceremonia">Ceremonia</option>
-            <option value="bizcocho">Bizcocho</option>
-            <option value="etiqueta">Etiqueta</option>
-            <option value="belleza">Belleza</option>
-            <option value="iluminacion">Iluminación</option>
-            <option value="centros">Centros de mesa</option>
-            <option value="recordatorios">Recordatorios</option>
-          </select>
-        </label>
-        <label><span>¿Dónde?</span>
-          <select id="s-city"><option>Medellín</option><option>Valle de Aburrá</option><option>Oriente antioqueño</option><option>Coveñas · Boda en la playa</option></select>
-        </label>
-        <button class="btn btn-coral" type="submit">Buscar</button>
-      </form>
     </div>
   </div>
 </section>
@@ -505,6 +503,29 @@ footer a:hover{color:var(--coral)}
     <span>Fecha cursillo prematrimonial</span><span class="q">“Una boda se prepara para un día, pero tu Matrimonio se construye para toda la vida.”</span><span>Club de Novias</span><span>Wedding Awards</span>
   </div>
 </div>
+
+<!-- PASO 1: FECHAS DE LOS CURSILLOS -->
+<section class="sec paso1" id="fechas">
+  <div class="wrap p1-grid">
+    <div>
+      <div class="eyebrow rv">Paso 1 · Cursillo prematrimonial</div>
+      <h2 class="h2 rv d1" style="margin-top:12px">Conoce las fechas de los <em>cursillos prematrimoniales</em></h2>
+      <p class="lead rv d2" style="margin-top:14px">Te mostramos la programación del cursillo y las <b>12 parroquias autorizadas</b> en Medellín y el Valle de Aburrá, con sus horarios y los documentos que necesitas.</p>
+      <form class="p1-form rv d3" id="p1Form" novalidate>
+        <input name="nombre" placeholder="Tu nombre" autocomplete="given-name" aria-label="Nombre" required>
+        <input name="celular" type="tel" inputmode="tel" placeholder="Celular" autocomplete="tel" aria-label="Celular" required>
+        <button class="btn btn-coral" type="submit">Ver fechas y parroquias <svg class="i"><use href="#i-arrow"/></svg></button>
+      </form>
+      <p class="p1-note rv d4">Gratis · Además entras al Club de Novias y recibes tus cheques regalo.</p>
+    </div>
+    <div class="p1-fotos rv d2">
+        <figure><img src="https://static.wixstatic.com/media/c27dd5_3c50549c7e21422aad3dc07b359c17b8~mv2.png/v1/fill/w_420,h_520,al_c,q_80,enc_auto/p.jpg" alt="Parroquia Santa Gertrudis · Envigado" loading="lazy"><figcaption>Santa Gertrudis · Envigado</figcaption></figure>
+        <figure><img src="https://static.wixstatic.com/media/c27dd5_3a2af4a10fcd41b1b34bff16055e5702~mv2.jpg/v1/fill/w_420,h_520,al_c,q_80,enc_auto/p.jpg" alt="Parroquia Nuestra Señora de Belén" loading="lazy"><figcaption>Nuestra Señora de Belén</figcaption></figure>
+        <figure><img src="https://static.wixstatic.com/media/c27dd5_00ece37e4e6e4f7cb6b874c32326655c~mv2.png/v1/fill/w_420,h_520,al_c,q_80,enc_auto/p.jpg" alt="Parroquia Nuestra Señora del Rosario · Bello" loading="lazy"><figcaption>Nuestra Señora del Rosario · Bello</figcaption></figure>
+        <figure><img src="https://static.wixstatic.com/media/c27dd5_825266dbf73442078fd6f3eb43d5b84e~mv2.jpg/v1/fill/w_420,h_520,al_c,q_80,enc_auto/p.jpg" alt="Parroquia Sagrado Corazón · Buenos Aires" loading="lazy"><figcaption>Sagrado Corazón · Buenos Aires</figcaption></figure>
+    </div>
+  </div>
+</section>
 
 <!-- GALERIA DECORACION -->
 <section class="sec gal-sec" id="decoracion">
@@ -844,8 +865,16 @@ footer a:hover{color:var(--coral)}
   var names={recepcion:'lugar de recepción',ceremonia:'ceremonia',bizcocho:'bizcocho',etiqueta:'etiqueta (vestidos y trajes)',belleza:'belleza',iluminacion:'iluminación',centros:'centros de mesa',recordatorios:'recordatorios'};
   var openWA=function(t){window.open('https://wa.me/'+WA+'?text='+encodeURIComponent(t),'_blank','noopener')};
   document.querySelectorAll('[data-cat]').forEach(function(a){a.addEventListener('click',function(e){e.preventDefault();openWA('Hola, busco empresas recomendadas de '+names[a.dataset.cat]+' en Medellín.')})});
-  var dmap={recepcion:'recepcion',ceremonia:'decoracion-ceremonia',bizcocho:'bizcocho',etiqueta:'vestido-novia',belleza:'belleza',iluminacion:'iluminacion',centros:'centros-de-mesa',recordatorios:'recordatorios'};
-  $('#search').addEventListener('submit',function(e){e.preventDefault();location.href=$('#s-city').value.indexOf('Cove')===0?'/#covenas':'/directorio#'+(dmap[$('#s-cat').value]||'')});
+
+  // Paso 1: fechas de los cursillos
+  $('#p1Form').addEventListener('submit',function(e){
+    e.preventDefault();var f=e.target,ok=true;
+    ['nombre','celular'].forEach(function(n){var el=f[n],bad=!el.value.trim();el.style.color=bad?'#ff6161':'';if(bad){ok=false;el.placeholder=(n==='nombre'?'Escribe tu nombre':'Escribe tu celular')}});
+    if(!ok){(f.nombre.value.trim()?f.celular:f.nombre).focus();return}
+    var msg='Hola, quiero conocer las fechas de los cursillos prematrimoniales y sus parroquias autorizadas.\n\nNombre: '+f.nombre.value+'\nCelular: '+f.celular.value;
+    window.open('https://wa.me/573217396623?text='+encodeURIComponent(msg),'_blank','noopener');
+    setTimeout(function(){location.href='/fechas-cursillos?registro=ok'},700);
+  });
 
   // Registro -> WhatsApp
   $('#regForm').addEventListener('submit',function(e){
