@@ -50,7 +50,7 @@ Ruta visible: tumatrimonio.com.co/bodas/medellin
 
 - Enlaces de sitio: Cursillo prematrimonial (/cursillo-prematrimonial-medellin) · Cheques regalo (/#cheques) · Proveedores (/#proveedores) · Bodas en Coveñas (/#covenas)
 - Textos destacados: Registro gratis · Cheques regalo · Fechas por WhatsApp · Proveedores selectos
-- Llamada: +57 300 442 7428
+- Llamada: +57 321 739 6623
 
 ## Configuración
 

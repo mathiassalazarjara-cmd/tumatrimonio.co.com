@@ -16,7 +16,7 @@ FOTOGRAFOS = [
 ESTILOS = ['Documental', 'Artística', 'Fine art', 'Clásica', 'Editorial', 'Destino / playa']
 ESPACIOS_LIBRES = 3   # tarjetas "Tu estudio aquí" que se muestran al final
 
-WA_TM = '573004427428'
+WA_TM = '573217396623'
 LOGO = 'https://static.wixstatic.com/media/c27dd5_adde11f06ec845d092e74f43e8acc02e~mv2.png/v1/crop/x_1700,y_1420,w_3050,h_505/fill/w_600,h_99,al_c,q_95,enc_auto/logo.png'
 HERO = 'https://images.unsplash.com/photo-1591604466107-ec97de577aff?w=1600&q=80&auto=format&fit=crop'
 e = html.escape
@@ -167,7 +167,7 @@ footer img{{height:34px}}
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="i-wa" viewBox="0 0 24 24"><path fill="currentColor" d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.21c5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2Zm5.8 14.06c-.24.68-1.42 1.3-1.95 1.35-.5.05-.97.23-3.27-.68-2.77-1.09-4.52-3.93-4.66-4.11-.13-.18-1.11-1.48-1.11-2.82 0-1.34.7-2 .95-2.27.25-.27.54-.34.72-.34h.52c.17 0 .39-.06.61.47.24.55.8 1.9.87 2.04.07.14.11.3.02.48-.09.18-.14.3-.27.46-.14.16-.29.36-.41.48-.14.14-.28.29-.12.56.16.27.71 1.17 1.52 1.89 1.05.93 1.93 1.22 2.2 1.36.27.14.43.11.59-.07.16-.18.68-.79.86-1.06.18-.27.36-.23.61-.14.25.09 1.59.75 1.86.89.27.14.45.2.52.32.07.11.07.66-.17 1.34Z"/></symbol></svg>
 
-<div class="topbar"><div class="wrap">Medellín · Informes&nbsp;<a href="https://wa.me/{WA_TM}"><b>300 442 74 28</b></a></div></div>
+<div class="topbar"><div class="wrap">Medellín · Informes&nbsp;<a href="https://wa.me/{WA_TM}"><b>321 739 6623</b></a></div></div>
 <header class="nav">
   <div class="wrap">
     <a href="/" class="logo"><img src="{LOGO}" alt="tu Matrimonio.com.co" width="242" height="40"></a>
@@ -225,7 +225,7 @@ footer img{{height:34px}}
 <footer>
   <div class="wrap">
     <a href="/"><img src="{LOGO}" alt="tu Matrimonio.com.co" loading="lazy"></a>
-    <span>Medellín · <a href="tel:+573004427428">300 442 74 28</a> · <a href="mailto:tumatrimonio@gmail.com">tumatrimonio@gmail.com</a></span>
+    <span>Medellín · <a href="tel:+573217396623">321 739 6623</a> · <a href="mailto:tumatrimonio@gmail.com">tumatrimonio@gmail.com</a></span>
     <a href="/directorio">← Volver al directorio</a>
   </div>
 </footer>
