@@ -62,7 +62,7 @@ svg.i{width:20px;height:20px;flex:none}
 .rv.d1{transition-delay:.1s}.rv.d2{transition-delay:.2s}.rv.d3{transition-delay:.3s}.rv.d4{transition-delay:.4s}
 
 /* ===== SPLASH ===== */
-#splash{position:fixed;inset:0;z-index:100;display:none;pointer-events:auto;cursor:pointer;animation:spAuto .01s linear 4.5s forwards}
+#splash{position:fixed;inset:0;z-index:100;display:none;pointer-events:auto;cursor:pointer;animation:spAuto .01s linear 6.5s forwards}
 @keyframes spAuto{to{visibility:hidden;pointer-events:none}}
 .js #splash{display:block}
 #splash .layer{position:absolute;inset:0;transition:transform 1s cubic-bezier(.77,0,.18,1)}
@@ -72,12 +72,14 @@ svg.i{width:20px;height:20px;flex:none}
 #splash.out .l1{transform:translateY(-100%);transition-delay:.18s}
 #splash.gone{display:none}
 .sp-box{display:flex;flex-direction:column;align-items:center;gap:22px;padding:20px}
-.sp-heart{width:96px;height:96px}
-.sp-heart path{fill:none;stroke:var(--coral);stroke-width:3.2;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:300;stroke-dashoffset:300;animation:draw 1.3s var(--ease) .15s forwards}
+.sp-logo{display:flex;align-items:flex-end;justify-content:center;gap:2%;height:calc(min(500px,84vw) / 6.9)}
+.sp-h{height:118%;width:auto;overflow:visible;flex:none;margin-bottom:-2%}
+.sp-h path{fill:var(--coral);fill-opacity:0;stroke:var(--coral);stroke-width:5;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:320;stroke-dashoffset:320;transform-origin:50% 55%;animation:draw 1.2s var(--ease) .2s forwards,hfill 2.4s ease-in-out 1.4s infinite}
+@keyframes hfill{0%,100%{fill-opacity:0;transform:scale(1)}45%,60%{fill-opacity:1;transform:scale(1.08)}}
 @keyframes draw{to{stroke-dashoffset:0}}
-.sp-logo{width:min(380px,78vw);clip-path:inset(0 100% 0 0);animation:wipe 1s var(--ease) .8s forwards}
+.sp-txt{height:100%;width:auto;clip-path:inset(0 100% 0 0);animation:wipe 1.2s var(--ease) 1s forwards}
 @keyframes wipe{to{clip-path:inset(0 0 0 0)}}
-.sp-tag{font-family:var(--title);letter-spacing:.35em;text-transform:uppercase;font-size:.72rem;color:var(--muted);opacity:0;animation:fade .8s ease 1.4s forwards}
+.sp-tag{font-family:var(--title);letter-spacing:.35em;text-transform:uppercase;font-size:.72rem;color:var(--muted);text-align:center;opacity:0;animation:fade .8s ease 2s forwards}
 @keyframes fade{to{opacity:1}}
 
 /* Top bar */
@@ -124,6 +126,8 @@ svg.i{width:20px;height:20px;flex:none}
 .w>span{display:inline-block;transform:translateY(110%);transition:transform 1s var(--ease)}
 .ready .w>span{transform:none}
 .hero p.sub{font-size:1rem;max-width:46ch;color:var(--ink)}
+.sub-q{display:block;color:var(--coral);font-weight:600;margin-bottom:4px}
+.sub-q:hover{text-decoration:underline}
 .hero .ctas{display:flex;gap:12px;margin-top:22px;flex-wrap:wrap}
 .hero .h-in{opacity:0;transform:translateY(20px);transition:opacity 1s var(--ease),transform 1s var(--ease)}
 .ready .hero .h-in{opacity:1;transform:none}
@@ -408,8 +412,7 @@ footer a:hover{color:var(--coral)}
   <div class="layer l1"></div>
   <div class="layer l2">
     <div class="sp-box">
-      <svg class="sp-heart" viewBox="0 0 100 100"><path d="M50 86C22 64 8 46 16 27 24 10 44 12 50 30 56 12 76 10 84 27 92 46 78 64 50 86Z"/></svg>
-      <img class="sp-logo" src="https://static.wixstatic.com/media/c27dd5_adde11f06ec845d092e74f43e8acc02e~mv2.png/v1/crop/x_1700,y_1420,w_3050,h_505/fill/w_900,h_149,al_c,q_95,enc_auto/logo.png" alt="">
+      <div class="sp-logo"><svg class="sp-h" viewBox="0 0 100 96" aria-hidden="true"><path d="M50 90C33 77 12 60 8 40 4 21 18 7 33 9 44 11 49 21 50 31 52 19 59 7 74 6 90 5 99 20 95 38 90 60 68 76 50 90Z"/></svg><img class="sp-txt" src="https://static.wixstatic.com/media/c27dd5_adde11f06ec845d092e74f43e8acc02e~mv2.png/v1/crop/x_2170,y_1420,w_2580,h_505/fill/w_1000,h_196,al_c,q_95,enc_auto/logo-texto.png" alt="tu Matrimonio.com.co"></div>
       <div class="sp-tag">Medellín · Desde el sí hasta el altar</div>
     </div>
   </div>
@@ -469,7 +472,7 @@ footer a:hover{color:var(--coral)}
         <span class="l2"><span class="w"><span>tu Matrimonio</span></span></span>
         <span class="l3"><span class="w"><span>se construye</span></span> <span class="w"><span>para toda la vida</span></span></span>
       </h1>
-      <p class="sub h-in" style="transition-delay:.7s">Inscríbete al cursillo prematrimonial, recibe cheques regalo de empresas selectas y encuentra a los mejores proveedores de Medellín en un solo lugar.</p>
+      <p class="sub h-in" style="transition-delay:.7s"><a href="#registro" class="sub-q">¿Quieres conocer las fechas de los cursillos y sus parroquias autorizadas?</a> Inscríbete al Club de Novias, recibe cheques regalo de empresas selectas y encuentra a los mejores proveedores de Medellín en un solo lugar.</p>
       <div class="ctas h-in" style="transition-delay:.85s">
         <a href="#registro" class="btn btn-coral">Inscríbete al Club de Novias <svg class="i"><use href="#i-arrow"/></svg></a>
         <a href="#cheques" class="btn btn-line">Ver mis cheques regalo</a>
@@ -616,7 +619,7 @@ footer a:hover{color:var(--coral)}
         <div class="ring"><svg class="i" style="width:34px;height:34px"><use href="#i-check"/></svg></div>
         <h3>¡Registro listo!</h3>
         <p class="note">Abrimos WhatsApp con tus datos para enviarte el enlace del cursillo y tus cheques regalo. ¡Felicitaciones!</p>
-        <a href="#proveedores" class="link-arrow">Mientras tanto, explora proveedores <svg class="i"><use href="#i-arrow"/></svg></a>
+        <a href="/fechas-cursillos?registro=ok" class="link-arrow">Ver fechas y parroquias del cursillo <svg class="i"><use href="#i-arrow"/></svg></a>
       </div>
     </div>
   </div>
@@ -809,7 +812,7 @@ footer a:hover{color:var(--coral)}
     setTimeout(function(){sp.classList.add('gone')},1400);
   }
   if(reduce){sp.classList.add('gone');document.body.classList.remove('lock');document.body.classList.add('ready')}
-  else{sp.addEventListener('click',start);setTimeout(start,2600)}
+  else{sp.addEventListener('click',start);setTimeout(start,4300)}
 
   // Corazones flotantes
   var hz=$('#hearts');
@@ -819,7 +822,7 @@ footer a:hover{color:var(--coral)}
 
   // Slideshow del hero
   var imgs=document.querySelectorAll('#slides img'),dots=document.querySelectorAll('#dots i'),cur=0;
-  setTimeout(function(){setInterval(function(){imgs[cur].classList.remove('on');dots[cur].classList.remove('on');cur=(cur+1)%imgs.length;imgs[cur].classList.add('on');dots[cur].classList.add('on')},5500)},2600);
+  setTimeout(function(){setInterval(function(){imgs[cur].classList.remove('on');dots[cur].classList.remove('on');cur=(cur+1)%imgs.length;imgs[cur].classList.add('on');dots[cur].classList.add('on')},5500)},4300);
 
   // Nav
   var nav=$('#nav');
@@ -854,6 +857,7 @@ footer a:hover{color:var(--coral)}
       (f.fecha.value?'\nFecha de la boda: '+f.fecha.value:'')+'\nCiudad: '+f.ciudad.value;
     if(f.fecha.value){store.set('tm_date',f.fecha.value);$('#wdate').value=f.fecha.value;plan()}
     openWA(msg);$('#formView').style.display='none';$('#okView').classList.add('show');
+    setTimeout(function(){location.href='/fechas-cursillos?registro=ok'},900);
   });
 
   // Planeador

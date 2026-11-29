@@ -31,6 +31,7 @@ Si eres Claude y te piden cambiar algo de esta web: lee esto primero, edita `ind
 - `index.html` — toda la web en UN solo archivo (HTML + `<style>` + `<script>`). Se dejó así a propósito: durante la propagación DNS, archivos separados (`app.js`) llegaban a veces desde Wix con 404 y la pantalla de entrada se quedaba trabada.
 - `cursillo-prematrimonial-medellin.html` — página de aterrizaje para Google Ads y SEO (`/cursillo-prematrimonial-medellin`). Formulario visible apenas abre, 3 pasos, cheques regalo, documentos para casarse por la Iglesia, preguntas frecuentes (con datos estructurados FAQPage) y cierre en coral. También es un solo archivo, con su CSS y JS adentro. Tiene `track()` listo: envía eventos a dataLayer, gtag y fbq cuando se instalen (`registro_cursillo`, `whatsapp_topbar`, `whatsapp_flotante`).
 - `directorio.html` — página `/directorio` con el directorio de empresas: 35 categorías de todo lo que participa en una boda, en 8 grupos (celebración, decoración, ceremonia, novia y novio, música y fiesta, foto y video, detalles, planeación y viaje). Tiene buscador, accesos rápidos por grupo y tarjetas con foto. Cada tarjeta abre WhatsApp pidiendo las empresas recomendadas de esa categoría, y cada categoría tiene un ancla (`/directorio#centros-de-mesa`). Al final, una invitación a las empresas para inscribirse. Se genera con `tools/directorio.py` (para agregar o editar categorías: editar la lista `G` y ejecutar `python3 tools/directorio.py directorio.html`).
+- `fechas-cursillos.html` — página `/fechas-cursillos` (sin indexar en Google). Muestra las 12 parroquias autorizadas con su foto, fechas, horario y modalidad, más los documentos requeridos; la información viene de la página original de Wix. Aquí llega la novia después de registrarse en el formulario (`?registro=ok` muestra la bienvenida). Se genera con `tools/fechas.py`: para cambiar fechas, editar `MES` y `PARROQUIAS` y ejecutar `python3 tools/fechas.py fechas-cursillos.html`.
 - `sitemap.xml` — inicio, cursillo y directorio.
 - `.vercelignore` — impide que se publiquen `*.md` y `tools/`.
 - `vercel.json` — `cleanUrls` y cabeceras de seguridad.
@@ -58,7 +59,7 @@ Si GitHub no está disponible, Vercel guarda el código de cada despliegue: se p
 
 ## Estructura de la página (en orden)
 
-1. **Pantalla de entrada:** se dibuja un corazón coral, el logo aparece como escrito y un telón blanco y coral sube. Dura unos 2,6 s, se salta con un clic y tiene un respaldo CSS que la oculta a los 4,5 s.
+1. **Pantalla de entrada:** solo el logo. Su corazón (SVG propio, al lado del texto del logo recortado de Wix) se dibuja y luego late, alternando entre relleno coral y solo contorno, mientras el texto aparece como escrito. Dura unos 4,3 s, se salta con un clic y tiene un respaldo CSS que la oculta a los 6,5 s.
 2. Barra superior taupe (Privilegios · Obsequios · Descuentos · Invitaciones + WhatsApp) y menú blanco con el logo.
 **Orden actual (pedido del dueño, 2026-11-29):** portada con la novia → franja con la frase → galería de decoración "Ideas que enamoran" → franja "Directorio de empresas" → empresas recomendadas (tarjetas que llevan a `/directorio#categoria` y botón "Ver el directorio completo") → Tu vestido → cursillo y registro → cheques → planeador → Club de Novias → Wedding Awards (más abajo) → inspiración → Coveñas → pie.
 
@@ -100,3 +101,4 @@ Si GitHub no está disponible, Vercel guarda el código de cada despliegue: se p
 - **2026-11-24:** Google Ads se maneja con la cuenta de Paula Andrea Jaramillo y todos los anuncios llegan a la página principal, no a la página del cursillo.
 - **2026-11-29:** galería de decoración después de la portada, directorio de empresas justo después, y los Wedding Awards más abajo. Nueva página `/directorio` con 35 categorías. El menú tiene "Directorio". Desde ahora se publica directo desde GitHub.
 - **2026-11-29:** el botón principal de la portada dice "Inscríbete al Club de Novias" (antes "Inscribirme al cursillo").
+- **2026-11-29:** entrada sin el corazón grande; ahora anima el corazón del logo (relleno y contorno) y dura más. El subtítulo de la portada empieza con "¿Quieres conocer las fechas de los cursillos y sus parroquias autorizadas?". Nueva página `/fechas-cursillos` con parroquias y fechas de Wix; al registrarse, la novia llega ahí.
