@@ -30,7 +30,9 @@ Si eres Claude y te piden cambiar algo de esta web: lee esto primero, edita `ind
 
 - `index.html` — toda la web en UN solo archivo (HTML + `<style>` + `<script>`). Se dejó así a propósito: durante la propagación DNS, archivos separados (`app.js`) llegaban a veces desde Wix con 404 y la pantalla de entrada se quedaba trabada.
 - `cursillo-prematrimonial-medellin.html` — página de aterrizaje para Google Ads y SEO (`/cursillo-prematrimonial-medellin`). Formulario visible apenas abre, 3 pasos, cheques regalo, documentos para casarse por la Iglesia, preguntas frecuentes (con datos estructurados FAQPage) y cierre en coral. También es un solo archivo, con su CSS y JS adentro. Tiene `track()` listo: envía eventos a dataLayer, gtag y fbq cuando se instalen (`registro_cursillo`, `whatsapp_topbar`, `whatsapp_flotante`).
-- `sitemap.xml` — inicio y página del cursillo.
+- `directorio.html` — página `/directorio` con el directorio de empresas: 35 categorías de todo lo que participa en una boda, en 8 grupos (celebración, decoración, ceremonia, novia y novio, música y fiesta, foto y video, detalles, planeación y viaje). Tiene buscador, accesos rápidos por grupo y tarjetas con foto. Cada tarjeta abre WhatsApp pidiendo las empresas recomendadas de esa categoría, y cada categoría tiene un ancla (`/directorio#centros-de-mesa`). Al final, una invitación a las empresas para inscribirse. Se genera con `tools/directorio.py` (para agregar o editar categorías: editar la lista `G` y ejecutar `python3 tools/directorio.py directorio.html`).
+- `sitemap.xml` — inicio, cursillo y directorio.
+- `.vercelignore` — impide que se publiquen `*.md` y `tools/`.
 - `vercel.json` — `cleanUrls` y cabeceras de seguridad.
 - `robots.txt` — incluye la ruta del sitemap.
 - Sitio 100 % estático, sin build. Framework en Vercel: ninguno.
@@ -39,8 +41,7 @@ Si eres Claude y te piden cambiar algo de esta web: lee esto primero, edita `ind
 
 1. Editar `index.html`.
 2. Probar local: `python3 -m http.server 8765` y revisar en escritorio (1440×900) y celular (390×844).
-3. Publicar en producción con la herramienta de Vercel `create_deployment` (teamId `team_cd3tn2uTbaa9HWkoQhPOwiu3`, `project: "tumatrimonio"`, `target: "production"`), enviando los archivos. `vercel.json` y `robots.txt` pueden ir por sha si no cambiaron:
-   - vercel.json → sha `692b546ecdfe87d68cc2cfd01ddd481dd4a79327`, size 231
+3. Hacer commit y push a GitHub (`main`). Luego publicar **desde GitHub** con `create_deployment` (teamId `team_cd3tn2uTbaa9HWkoQhPOwiu3`, `project: "tumatrimonio"`, `target: "production"`, `gitSource: {type: "github", org: "mathiassalazarjara-cmd", repo: "tumatrimonio.co.com", ref: "main", sha: <commit>}`). Así no hay que pegar los archivos y la web siempre coincide con el repo.
 4. Verificar: `curl https://tumatrimonio.vercel.app/` y comparar sha1 con el archivo local.
 5. Hacer commit y push a GitHub, y anotar el cambio en la bitácora de abajo.
 
@@ -59,6 +60,8 @@ Si GitHub no está disponible, Vercel guarda el código de cada despliegue: se p
 
 1. **Pantalla de entrada:** se dibuja un corazón coral, el logo aparece como escrito y un telón blanco y coral sube. Dura unos 2,6 s, se salta con un clic y tiene un respaldo CSS que la oculta a los 4,5 s.
 2. Barra superior taupe (Privilegios · Obsequios · Descuentos · Invitaciones + WhatsApp) y menú blanco con el logo.
+**Orden actual (pedido del dueño, 2026-11-29):** portada con la novia → franja con la frase → galería de decoración "Ideas que enamoran" → franja "Directorio de empresas" → empresas recomendadas (tarjetas que llevan a `/directorio#categoria` y botón "Ver el directorio completo") → Tu vestido → cursillo y registro → cheques → planeador → Club de Novias → Wedding Awards (más abajo) → inspiración → Coveñas → pie.
+
 3. **Portada (hero), todo visible sin bajar:** la novia original de la web de Wix, más pequeña, a la izquierda y difuminada hacia el velo. Las fotos de fondo cambian cada 5,5 s, empezando por esa novia (luego `91c6…`, `80846…`, `1e149…`). A la derecha, sobre el velo: titular "UNA BODA SE PREPARA PARA UN DÍA, *tu Matrimonio* SE CONSTRUYE PARA TODA LA VIDA", subtítulo, botones "Inscribirme al cursillo" y "Ver mis cheques regalo", y el buscador de proveedores (qué y dónde). En celular la foto va arriba y el texto en una tarjeta blanca debajo.
 4. Franja taupe en movimiento con la frase de marca.
 5. Cursillo y registro: 5 beneficios a la izquierda y el formulario a la derecha. El formulario abre WhatsApp con los datos (no hay backend).
@@ -95,3 +98,4 @@ Si GitHub no está disponible, Vercel guarda el código de cada despliegue: se p
 - **2026-11-23:** proyecto guardado en GitHub (repo privado `tumatrimonio.co.com`) y respaldo en Google Drive. Se agregaron `PROYECTO.md` y `CLAUDE.md`.
 - **2026-11-23:** nueva página `/cursillo-prematrimonial-medellin` para pautar en Google Ads, más `sitemap.xml` y `robots.txt` con sitemap. Se inició la preparación de Google Ads.
 - **2026-11-24:** Google Ads se maneja con la cuenta de Paula Andrea Jaramillo y todos los anuncios llegan a la página principal, no a la página del cursillo.
+- **2026-11-29:** galería de decoración después de la portada, directorio de empresas justo después, y los Wedding Awards más abajo. Nueva página `/directorio` con 35 categorías. El menú tiene "Directorio". Desde ahora se publica directo desde GitHub.

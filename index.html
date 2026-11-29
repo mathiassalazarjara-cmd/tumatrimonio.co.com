@@ -154,6 +154,18 @@ svg.i{width:20px;height:20px;flex:none}
 .band .track .q{font-family:var(--script);text-transform:none;letter-spacing:0;font-size:1.45rem;font-weight:500}
 @keyframes mq{to{transform:translateX(-50%)}}
 
+/* Galería de decoración */
+.gal-sec{background:#fff}
+.gal{columns:4 240px;column-gap:14px}
+.gt{display:block;position:relative;border-radius:16px;overflow:hidden;margin-bottom:14px;break-inside:avoid;background:var(--taupe-l)}
+.gt img{width:100%;height:auto;transition:transform 1.1s var(--ease)}
+.gt:hover img{transform:scale(1.06)}
+.gt span{position:absolute;left:12px;bottom:12px;background:rgba(255,255,255,.92);color:var(--brown);font-family:var(--title);font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;padding:6px 12px;border-radius:999px;transition:background .3s,color .3s}
+.gt:hover span{background:var(--coral);color:#fff}
+.dir-cta{text-align:center;margin-top:34px}
+.cband h2 a:hover{opacity:.85}
+@media (max-width:560px){.gal{columns:2;column-gap:10px}.gt{margin-bottom:10px;border-radius:12px}.gt span{font-size:.6rem;left:8px;bottom:8px;padding:4px 8px}}
+
 /* Coral title bands (como la original) */
 .cband{background:var(--coral);color:#fff;padding:34px 0;text-align:center;position:relative}
 .cband .wrap{display:flex;align-items:center;justify-content:center;gap:clamp(14px,3vw,34px);flex-wrap:wrap}
@@ -416,7 +428,7 @@ footer a:hover{color:var(--coral)}
     <nav class="menu" aria-label="Principal">
       <a href="#cursillo">Cursillo</a>
       <a href="#cheques">Cheques regalo</a>
-      <a href="#proveedores">Proveedores</a>
+      <a href="/directorio">Directorio</a>
       <a href="#awards">Wedding Awards</a>
       <a href="#inspiracion">Ideas</a>
       <a href="#covenas">Coveñas</a>
@@ -431,7 +443,7 @@ footer a:hover{color:var(--coral)}
   <nav>
     <a href="#cursillo">Cursillo prematrimonial</a>
     <a href="#cheques">Cheques regalo</a>
-    <a href="#proveedores">Proveedores</a>
+    <a href="/directorio">Directorio</a>
     <a href="#awards">Wedding Awards</a>
     <a href="#inspiracion">Ideas &amp; tendencias</a>
     <a href="#covenas">Noviademar · Coveñas</a>
@@ -490,6 +502,79 @@ footer a:hover{color:var(--coral)}
     <span>Fecha cursillo prematrimonial</span><span class="q">“Una boda se prepara para un día, pero tu Matrimonio se construye para toda la vida.”</span><span>Club de Novias</span><span>Wedding Awards</span>
   </div>
 </div>
+
+<!-- GALERIA DECORACION -->
+<section class="sec gal-sec" id="decoracion">
+  <div class="wrap">
+    <div class="sec-head">
+      <div>
+        <div class="eyebrow rv">Inspiración en decoración</div>
+        <h2 class="h2 rv d1" style="margin-top:12px">Ideas que <em>enamoran</em></h2>
+      </div>
+      <a href="/directorio" class="link-arrow rv">Ver todas las empresas <svg class="i"><use href="#i-arrow"/></svg></a>
+    </div>
+    <div class="gal">
+      <a class="gt" href="/directorio#centros-de-mesa"><img src="https://static.wixstatic.com/media/c27dd5_ea963ff5b18a45069006cc7590409f55~mv2.png/v1/fill/w_600,h_800,al_c,q_80,enc_auto/g.jpg" alt="Centros de mesa" loading="lazy"><span>Centros de mesa</span></a>
+      <a class="gt" href="/directorio#invitaciones"><img src="https://static.wixstatic.com/media/c27dd5_22dc5387ee8b441b8e9ffda7ba80a723~mv2.png/v1/fill/w_600,h_450,al_c,q_80,enc_auto/g.jpg" alt="Invitaciones" loading="lazy"><span>Invitaciones</span></a>
+      <a class="gt" href="/directorio#iluminacion"><img src="https://static.wixstatic.com/media/nsplsh_b7e1518fa7af43c78e9589fb9c512d19~mv2.jpg/v1/fill/w_600,h_780,al_c,q_80,enc_auto/g.jpg" alt="Iluminación" loading="lazy"><span>Iluminación</span></a>
+      <a class="gt" href="/directorio#decoracion-ceremonia"><img src="https://images.unsplash.com/photo-1529636798458-92182e662485?w=600&h=650&q=75&auto=format&fit=crop" alt="Arcos florales" loading="lazy"><span>Arcos florales</span></a>
+      <a class="gt" href="/directorio#centros-de-mesa"><img src="https://static.wixstatic.com/media/c27dd5_ed82606c0e5e4f848a3ba458a0580430~mv2.png/v1/fill/w_600,h_480,al_c,q_80,enc_auto/g.jpg" alt="Velas y montajes" loading="lazy"><span>Velas y montajes</span></a>
+      <a class="gt" href="/directorio#flores"><img src="https://static.wixstatic.com/media/c27dd5_7d8bb918c6e44fc0a9342774b46e130c~mv2.jpg/v1/fill/w_600,h_600,al_c,q_80,enc_auto/g.jpg" alt="Flores y ramos" loading="lazy"><span>Flores y ramos</span></a>
+      <a class="gt" href="/directorio#recordatorios"><img src="https://static.wixstatic.com/media/nsplsh_08488aa831924a7ca0d60eb37cc0364f~mv2.jpg/v1/fill/w_600,h_560,al_c,q_80,enc_auto/g.jpg" alt="Recordatorios" loading="lazy"><span>Recordatorios</span></a>
+      <a class="gt" href="/directorio#decoracion-ceremonia"><img src="https://static.wixstatic.com/media/14032b9f91d34a688e3f6e12f5feeb57.jpg/v1/fill/w_600,h_720,al_c,q_80,enc_auto/g.jpg" alt="Ceremonia" loading="lazy"><span>Ceremonia</span></a>
+      <a class="gt" href="/directorio#mesa-dulce"><img src="https://static.wixstatic.com/media/c27dd5_a9cd6a7672ac410b80c276320cafb908~mv2.png/v1/fill/w_600,h_480,al_c,q_80,enc_auto/g.jpg" alt="Mesa dulce" loading="lazy"><span>Mesa dulce</span></a>
+      <a class="gt" href="/directorio#recepcion"><img src="https://images.unsplash.com/photo-1519225421980-715cb0215aed?w=600&h=700&q=75&auto=format&fit=crop" alt="Mesas de recepción" loading="lazy"><span>Mesas de recepción</span></a>
+      <a class="gt" href="/directorio#fincas"><img src="https://images.unsplash.com/photo-1522673607200-164d1b6ce486?w=600&h=460&q=75&auto=format&fit=crop" alt="Bodas al aire libre" loading="lazy"><span>Bodas al aire libre</span></a>
+      <a class="gt" href="/directorio#coveñas"><img src="https://static.wixstatic.com/media/c27dd5_eda96ea9e2594594b4cd3ccee07562db~mv2.jpg/v1/fill/w_600,h_600,al_l,q_80,enc_auto/g.jpg" alt="Decoración de playa" loading="lazy"><span>Decoración de playa</span></a>
+    </div>
+  </div>
+</section>
+
+<div class="cband">
+  <div class="wrap">
+    <svg aria-hidden="true"><use href="#i-cake"/></svg><svg aria-hidden="true"><use href="#i-cam"/></svg>
+    <h2><a href="/directorio">Directorio de empresas</a></h2>
+    <svg aria-hidden="true"><use href="#i-rings"/></svg><svg aria-hidden="true"><use href="#i-gift"/></svg>
+  </div>
+</div>
+
+<!-- PROVEEDORES -->
+<section class="sec cats-sec" id="proveedores">
+  <div class="wrap">
+    <div class="sec-head">
+      <div>
+        <div class="eyebrow rv">Directorio de empresas · Medellín</div>
+        <h2 class="h2 rv d1" style="margin-top:12px">Empresas <em>recomendadas</em></h2>
+        <p class="lead rv d2">Proveedores seleccionados por su calidad, compromiso y amor por los detalles. Elige una categoría o mira el directorio completo con todas las empresas que participan en una boda.</p>
+      </div>
+    </div>
+    <div class="cats">
+      <a class="cat wide rv" href="/directorio#recepcion"><img src="https://static.wixstatic.com/media/c27dd5_ea963ff5b18a45069006cc7590409f55~mv2.png/v1/fill/w_1200,h_800,al_c,q_80,enc_auto/recepcion.jpg" alt="Recepción decorada con flores rosadas" loading="lazy"><span class="go"><svg class="i"><use href="#i-arrow"/></svg></span><div class="meta"><h3>Recepción</h3><p>Salones, fincas y haciendas para celebrar.</p></div></a>
+      <a class="cat rv d1" href="/directorio#decoracion-ceremonia"><img src="https://static.wixstatic.com/media/14032b9f91d34a688e3f6e12f5feeb57.jpg/v1/fill/w_600,h_800,al_c,q_80,enc_auto/ceremonia.jpg" alt="Pasillo de ceremonia con flores" loading="lazy"><span class="go"><svg class="i"><use href="#i-arrow"/></svg></span><div class="meta"><h3>Ceremonia</h3><p>Decoración y arreglos para la iglesia.</p></div></a>
+      <a class="cat rv d2" href="/directorio#bizcocho"><img src="https://static.wixstatic.com/media/nsplsh_66584175434d4559475934~mv2.jpg/v1/fill/w_600,h_800,al_c,q_80,enc_auto/bizcocho.jpg" alt="Bizcocho de bodas con flores" loading="lazy"><span class="go"><svg class="i"><use href="#i-arrow"/></svg></span><div class="meta"><h3>Bizcocho</h3><p>Ponqués de exhibición y repostería fina.</p></div></a>
+      <a class="cat rv" href="/directorio#invitaciones"><img src="https://static.wixstatic.com/media/c27dd5_22dc5387ee8b441b8e9ffda7ba80a723~mv2.png/v1/fill/w_600,h_800,al_c,q_80,enc_auto/etiqueta.jpg" alt="Invitación de boda con velas" loading="lazy"><span class="go"><svg class="i"><use href="#i-arrow"/></svg></span><div class="meta"><h3>Etiqueta</h3><p>Invitaciones y protocolo.</p></div></a>
+      <a class="cat rv d1" href="/directorio#belleza"><img src="https://static.wixstatic.com/media/c27dd5_91c6ed7fa4eb4a0d81f92a8209489408~mv2.jpg/v1/fill/w_600,h_800,al_c,q_80,enc_auto/belleza.jpg" alt="Maquillaje de novia" loading="lazy"><span class="go"><svg class="i"><use href="#i-arrow"/></svg></span><div class="meta"><h3>Belleza</h3><p>Maquillaje, peinado y spa.</p></div></a>
+      <a class="cat rv d2" href="/directorio#centros-de-mesa"><img src="https://static.wixstatic.com/media/c27dd5_9339802e9f0442dbad43e4c9ad591cba~mv2.png/v1/fill/w_600,h_800,al_c,q_80,enc_auto/centros.jpg" alt="Arreglo floral rosado" loading="lazy"><span class="go"><svg class="i"><use href="#i-arrow"/></svg></span><div class="meta"><h3>Centros de mesa</h3><p>Flores y montajes que enamoran.</p></div></a>
+      <a class="cat rv d3" href="/directorio#iluminacion"><img src="https://static.wixstatic.com/media/nsplsh_b7e1518fa7af43c78e9589fb9c512d19~mv2.jpg/v1/fill/w_600,h_800,al_c,q_80,enc_auto/iluminacion.jpg" alt="Lámpara de flores iluminada" loading="lazy"><span class="go"><svg class="i"><use href="#i-arrow"/></svg></span><div class="meta"><h3>Iluminación</h3><p>Ambientes cálidos y escenografía.</p></div></a>
+      <a class="cat wide rv" href="/directorio#recordatorios"><img src="https://static.wixstatic.com/media/nsplsh_08488aa831924a7ca0d60eb37cc0364f~mv2.jpg/v1/fill/w_1200,h_800,al_c,q_80,enc_auto/recordatorios.jpg" alt="Recordatorios de boda" loading="lazy"><span class="go"><svg class="i"><use href="#i-arrow"/></svg></span><div class="meta"><h3>Recordatorios</h3><p>Detalles para tus invitados.</p></div></a>
+      <a class="cat rv d1" href="/directorio#mesa-dulce"><img src="https://static.wixstatic.com/media/c27dd5_a9cd6a7672ac410b80c276320cafb908~mv2.png/v1/fill/w_600,h_800,al_c,q_80,enc_auto/mesa.jpg" alt="Mesa de bizcochos" loading="lazy"><span class="go"><svg class="i"><use href="#i-arrow"/></svg></span><div class="meta"><h3>Mesa dulce</h3><p>Postres y estaciones.</p></div></a>
+    </div>
+    <div class="dir-cta"><a href="/directorio" class="btn btn-coral">Ver el directorio completo · 35 categorías <svg class="i"><use href="#i-arrow"/></svg></a></div>
+  </div>
+</section>
+
+<div class="cband">
+  <div class="wrap"><h2>Tu vestido</h2></div>
+</div>
+<section class="sec cats-sec" style="padding-top:40px">
+  <div class="wrap">
+    <div class="attire">
+      <a class="cat rv" href="/directorio#vestido-novia"><img src="https://static.wixstatic.com/media/c27dd5_747c2b30850c45fc8952a4f86298d3d6~mv2.png/v1/fill/w_700,h_930,al_c,q_80,enc_auto/novia.jpg" alt="Novia con vestido strapless" loading="lazy"><span class="go"><svg class="i"><use href="#i-arrow"/></svg></span><div class="meta"><h3>Novia</h3></div></a>
+      <a class="cat rv d1" href="/directorio#traje-novio"><img src="https://images.unsplash.com/photo-1550005809-91ad75fb315f?w=700&q=75&auto=format&fit=crop" alt="Novio con traje" loading="lazy"><span class="go"><svg class="i"><use href="#i-arrow"/></svg></span><div class="meta"><h3>Novio</h3></div></a>
+      <a class="cat rv d2" href="/directorio#pajes"><img src="https://static.wixstatic.com/media/c27dd5_f56ac0ae5d4e4214acf2379e3c951c5d~mv2.jpg/v1/fill/w_700,h_930,al_c,q_80,enc_auto/pajes.jpg" alt="Niña paje con corona de flores" loading="lazy"><span class="go"><svg class="i"><use href="#i-arrow"/></svg></span><div class="meta"><h3>Pajes</h3></div></a>
+    </div>
+  </div>
+</section>
 
 <!-- CURSILLO + REGISTRO -->
 <section class="sec cursillo" id="cursillo">
@@ -556,79 +641,6 @@ footer a:hover{color:var(--coral)}
   </div>
 </section>
 
-<div class="cband">
-  <div class="wrap">
-    <svg aria-hidden="true"><use href="#i-cake"/></svg><svg aria-hidden="true"><use href="#i-cam"/></svg>
-    <h2>Directorio de empresas</h2>
-    <svg aria-hidden="true"><use href="#i-rings"/></svg><svg aria-hidden="true"><use href="#i-gift"/></svg>
-  </div>
-</div>
-
-<!-- AWARDS -->
-<section class="sec awards" id="awards">
-  <div class="wrap aw-grid">
-    <div class="aw-photo rv">
-      <img src="https://static.wixstatic.com/media/c27dd5_ed82606c0e5e4f848a3ba458a0580430~mv2.png/v1/fill/w_1100,h_880,al_c,q_85,enc_auto/awards.jpg" alt="Mesa de recepción con velas y rosas" loading="lazy">
-      <div class="seal"><div><svg><use href="#i-trophy"/></svg><b>WEDDING<br>AWARDS</b><small>MEDELLÍN</small></div></div>
-    </div>
-    <div class="aw-txt">
-      <svg class="trophy rv" aria-hidden="true"><use href="#i-trophy"/></svg>
-      <h2 class="h2 rv d1">Wedding <em>Awards</em></h2>
-      <p class="lead rv d2">Celebramos la excelencia, el talento y la pasión de las empresas que hacen realidad los sueños de cada pareja. Un reconocimiento a quienes marcan la diferencia en la industria de bodas por su calidad, compromiso y amor por los detalles.</p>
-      <div class="aw-cats rv d3"><span>Recepción</span><span>Ceremonia</span><span>Bizcocho</span><span>Belleza</span><span>Etiqueta</span><span>Iluminación</span><span>Centros de mesa</span></div>
-      <div class="aw-btns rv d4">
-        <a href="#proveedores" class="btn btn-coral">Conoce las empresas destacadas de Medellín</a>
-        <a href="https://wa.me/573004427428?text=Hola%2C%20quiero%20postular%20mi%20empresa%20a%20los%20Wedding%20Awards" target="_blank" rel="noopener" class="link-arrow">Postula tu empresa <svg class="i"><use href="#i-arrow"/></svg></a>
-      </div>
-    </div>
-  </div>
-</section>
-
-<div class="cband">
-  <div class="wrap">
-    <svg aria-hidden="true"><use href="#i-env"/></svg>
-    <h2>Empresas recomendadas</h2>
-    <svg aria-hidden="true"><use href="#i-gift"/></svg>
-  </div>
-</div>
-
-<!-- PROVEEDORES -->
-<section class="sec cats-sec" id="proveedores">
-  <div class="wrap">
-    <div class="sec-head">
-      <div>
-        <div class="eyebrow rv">Directorio · Medellín</div>
-        <h2 class="h2 rv d1" style="margin-top:12px">Lo mejor para <em>cada detalle</em></h2>
-        <p class="lead rv d2">Proveedores seleccionados por su calidad, compromiso y amor por los detalles. Elige una categoría y te conectamos con los mejores.</p>
-      </div>
-    </div>
-    <div class="cats">
-      <a class="cat wide rv" data-cat="recepcion" href="#"><img src="https://static.wixstatic.com/media/c27dd5_ea963ff5b18a45069006cc7590409f55~mv2.png/v1/fill/w_1200,h_800,al_c,q_80,enc_auto/recepcion.jpg" alt="Recepción decorada con flores rosadas" loading="lazy"><span class="go"><svg class="i"><use href="#i-arrow"/></svg></span><div class="meta"><h3>Recepción</h3><p>Salones, fincas y haciendas para celebrar.</p></div></a>
-      <a class="cat rv d1" data-cat="ceremonia" href="#"><img src="https://static.wixstatic.com/media/14032b9f91d34a688e3f6e12f5feeb57.jpg/v1/fill/w_600,h_800,al_c,q_80,enc_auto/ceremonia.jpg" alt="Pasillo de ceremonia con flores" loading="lazy"><span class="go"><svg class="i"><use href="#i-arrow"/></svg></span><div class="meta"><h3>Ceremonia</h3><p>Decoración y arreglos para la iglesia.</p></div></a>
-      <a class="cat rv d2" data-cat="bizcocho" href="#"><img src="https://static.wixstatic.com/media/nsplsh_66584175434d4559475934~mv2.jpg/v1/fill/w_600,h_800,al_c,q_80,enc_auto/bizcocho.jpg" alt="Bizcocho de bodas con flores" loading="lazy"><span class="go"><svg class="i"><use href="#i-arrow"/></svg></span><div class="meta"><h3>Bizcocho</h3><p>Ponqués de exhibición y repostería fina.</p></div></a>
-      <a class="cat rv" data-cat="etiqueta" href="#"><img src="https://static.wixstatic.com/media/c27dd5_22dc5387ee8b441b8e9ffda7ba80a723~mv2.png/v1/fill/w_600,h_800,al_c,q_80,enc_auto/etiqueta.jpg" alt="Invitación de boda con velas" loading="lazy"><span class="go"><svg class="i"><use href="#i-arrow"/></svg></span><div class="meta"><h3>Etiqueta</h3><p>Invitaciones y protocolo.</p></div></a>
-      <a class="cat rv d1" data-cat="belleza" href="#"><img src="https://static.wixstatic.com/media/c27dd5_91c6ed7fa4eb4a0d81f92a8209489408~mv2.jpg/v1/fill/w_600,h_800,al_c,q_80,enc_auto/belleza.jpg" alt="Maquillaje de novia" loading="lazy"><span class="go"><svg class="i"><use href="#i-arrow"/></svg></span><div class="meta"><h3>Belleza</h3><p>Maquillaje, peinado y spa.</p></div></a>
-      <a class="cat rv d2" data-cat="centros" href="#"><img src="https://static.wixstatic.com/media/c27dd5_9339802e9f0442dbad43e4c9ad591cba~mv2.png/v1/fill/w_600,h_800,al_c,q_80,enc_auto/centros.jpg" alt="Arreglo floral rosado" loading="lazy"><span class="go"><svg class="i"><use href="#i-arrow"/></svg></span><div class="meta"><h3>Centros de mesa</h3><p>Flores y montajes que enamoran.</p></div></a>
-      <a class="cat rv d3" data-cat="iluminacion" href="#"><img src="https://static.wixstatic.com/media/nsplsh_b7e1518fa7af43c78e9589fb9c512d19~mv2.jpg/v1/fill/w_600,h_800,al_c,q_80,enc_auto/iluminacion.jpg" alt="Lámpara de flores iluminada" loading="lazy"><span class="go"><svg class="i"><use href="#i-arrow"/></svg></span><div class="meta"><h3>Iluminación</h3><p>Ambientes cálidos y escenografía.</p></div></a>
-      <a class="cat wide rv" data-cat="recordatorios" href="#"><img src="https://static.wixstatic.com/media/nsplsh_08488aa831924a7ca0d60eb37cc0364f~mv2.jpg/v1/fill/w_1200,h_800,al_c,q_80,enc_auto/recordatorios.jpg" alt="Recordatorios de boda" loading="lazy"><span class="go"><svg class="i"><use href="#i-arrow"/></svg></span><div class="meta"><h3>Recordatorios</h3><p>Detalles para tus invitados.</p></div></a>
-      <a class="cat rv d1" data-cat="recepcion" href="#"><img src="https://static.wixstatic.com/media/c27dd5_a9cd6a7672ac410b80c276320cafb908~mv2.png/v1/fill/w_600,h_800,al_c,q_80,enc_auto/mesa.jpg" alt="Mesa de bizcochos" loading="lazy"><span class="go"><svg class="i"><use href="#i-arrow"/></svg></span><div class="meta"><h3>Mesa dulce</h3><p>Postres y estaciones.</p></div></a>
-    </div>
-  </div>
-</section>
-
-<div class="cband">
-  <div class="wrap"><h2>Tu vestido</h2></div>
-</div>
-<section class="sec cats-sec" style="padding-top:40px">
-  <div class="wrap">
-    <div class="attire">
-      <a class="cat rv" data-cat="etiqueta" href="#"><img src="https://static.wixstatic.com/media/c27dd5_747c2b30850c45fc8952a4f86298d3d6~mv2.png/v1/fill/w_700,h_930,al_c,q_80,enc_auto/novia.jpg" alt="Novia con vestido strapless" loading="lazy"><span class="go"><svg class="i"><use href="#i-arrow"/></svg></span><div class="meta"><h3>Novia</h3></div></a>
-      <a class="cat rv d1" data-cat="etiqueta" href="#"><img src="https://images.unsplash.com/photo-1550005809-91ad75fb315f?w=700&q=75&auto=format&fit=crop" alt="Novio con traje" loading="lazy"><span class="go"><svg class="i"><use href="#i-arrow"/></svg></span><div class="meta"><h3>Novio</h3></div></a>
-      <a class="cat rv d2" data-cat="etiqueta" href="#"><img src="https://static.wixstatic.com/media/c27dd5_f56ac0ae5d4e4214acf2379e3c951c5d~mv2.jpg/v1/fill/w_700,h_930,al_c,q_80,enc_auto/pajes.jpg" alt="Niña paje con corona de flores" loading="lazy"><span class="go"><svg class="i"><use href="#i-arrow"/></svg></span><div class="meta"><h3>Pajes</h3></div></a>
-    </div>
-  </div>
-</section>
-
 <!-- PLANNER -->
 <section class="sec planner" id="planeador">
   <div class="wrap pl-grid">
@@ -668,6 +680,26 @@ footer a:hover{color:var(--coral)}
         <h2 class="h2">Club de <em>Novias</em></h2>
         <p>Regístrate y recibe grandes beneficios: privilegios, obsequios, descuentos e invitaciones exclusivas de las empresas más selectas de Medellín.</p>
         <a href="#registro" class="btn btn-coral">Cheques regalo · Empresas selectas</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- AWARDS -->
+<section class="sec awards" id="awards">
+  <div class="wrap aw-grid">
+    <div class="aw-photo rv">
+      <img src="https://static.wixstatic.com/media/c27dd5_ed82606c0e5e4f848a3ba458a0580430~mv2.png/v1/fill/w_1100,h_880,al_c,q_85,enc_auto/awards.jpg" alt="Mesa de recepción con velas y rosas" loading="lazy">
+      <div class="seal"><div><svg><use href="#i-trophy"/></svg><b>WEDDING<br>AWARDS</b><small>MEDELLÍN</small></div></div>
+    </div>
+    <div class="aw-txt">
+      <svg class="trophy rv" aria-hidden="true"><use href="#i-trophy"/></svg>
+      <h2 class="h2 rv d1">Wedding <em>Awards</em></h2>
+      <p class="lead rv d2">Celebramos la excelencia, el talento y la pasión de las empresas que hacen realidad los sueños de cada pareja. Un reconocimiento a quienes marcan la diferencia en la industria de bodas por su calidad, compromiso y amor por los detalles.</p>
+      <div class="aw-cats rv d3"><span>Recepción</span><span>Ceremonia</span><span>Bizcocho</span><span>Belleza</span><span>Etiqueta</span><span>Iluminación</span><span>Centros de mesa</span></div>
+      <div class="aw-btns rv d4">
+        <a href="/directorio" class="btn btn-coral">Conoce las empresas destacadas de Medellín</a>
+        <a href="https://wa.me/573004427428?text=Hola%2C%20quiero%20postular%20mi%20empresa%20a%20los%20Wedding%20Awards" target="_blank" rel="noopener" class="link-arrow">Postula tu empresa <svg class="i"><use href="#i-arrow"/></svg></a>
       </div>
     </div>
   </div>
@@ -739,7 +771,7 @@ footer a:hover{color:var(--coral)}
       </div>
       <div>
         <h5>Explora</h5>
-        <ul><li><a href="#cursillo">Cursillo prematrimonial</a></li><li><a href="#cheques">Cheques regalo</a></li><li><a href="#proveedores">Directorio de empresas</a></li><li><a href="#awards">Wedding Awards</a></li></ul>
+        <ul><li><a href="#cursillo">Cursillo prematrimonial</a></li><li><a href="#cheques">Cheques regalo</a></li><li><a href="/directorio">Directorio de empresas</a></li><li><a href="#awards">Wedding Awards</a></li></ul>
       </div>
       <div>
         <h5>Inspiración</h5>
@@ -809,7 +841,8 @@ footer a:hover{color:var(--coral)}
   var names={recepcion:'lugar de recepción',ceremonia:'ceremonia',bizcocho:'bizcocho',etiqueta:'etiqueta (vestidos y trajes)',belleza:'belleza',iluminacion:'iluminación',centros:'centros de mesa',recordatorios:'recordatorios'};
   var openWA=function(t){window.open('https://wa.me/'+WA+'?text='+encodeURIComponent(t),'_blank','noopener')};
   document.querySelectorAll('[data-cat]').forEach(function(a){a.addEventListener('click',function(e){e.preventDefault();openWA('Hola, busco empresas recomendadas de '+names[a.dataset.cat]+' en Medellín.')})});
-  $('#search').addEventListener('submit',function(e){e.preventDefault();openWA('Hola, busco proveedores de '+names[$('#s-cat').value]+' en '+$('#s-city').value+'.')});
+  var dmap={recepcion:'recepcion',ceremonia:'decoracion-ceremonia',bizcocho:'bizcocho',etiqueta:'vestido-novia',belleza:'belleza',iluminacion:'iluminacion',centros:'centros-de-mesa',recordatorios:'recordatorios'};
+  $('#search').addEventListener('submit',function(e){e.preventDefault();location.href=$('#s-city').value.indexOf('Cove')===0?'/#covenas':'/directorio#'+(dmap[$('#s-cat').value]||'')});
 
   // Registro -> WhatsApp
   $('#regForm').addEventListener('submit',function(e){
