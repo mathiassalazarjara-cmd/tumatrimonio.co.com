@@ -76,6 +76,13 @@ Si GitHub no está disponible, Vercel guarda el código de cada despliegue: se p
 12. Noviademar · Coveñas: foto de playa, logo, botón para cotizar por WhatsApp, galería y franja azul cielo "Directorio de empresas Coveñas".
 13. Pie de página taupe y botón flotante de WhatsApp.
 
+## Estado de publicación
+
+- **En el dominio (producción):** la versión del 2026-11-23 (portada con la novia a la izquierda, todo en un solo archivo).
+- **En `main`, pendiente de que el dueño diga "publica":** galería de decoración, `/directorio`, Wedding Awards más abajo, entrada con el corazón del logo animado, `/fechas-cursillos`, botón "Inscríbete al Club de Novias", registro al 321 739 6623 y `/fotografos`.
+- **Fotos pendientes que enviará el dueño** para el directorio: iglesia, mariposas, traje de novio sin cara, tiara de cristal de Murano en hilo dorado (no corona), DJ, orquesta, hora loca, fotografía, video, cabina de fotos, carro antiguo y novios en un hotel frente al mar. No generarlas con IA: él las manda.
+- **Fechas del cursillo:** las de `/fechas-cursillos` son de noviembre 2026; él enviará las nuevas.
+
 ## Google Ads (en curso)
 
 - Plan: campaña de Búsqueda desde la cuenta de Google Ads de Paula Andrea Jaramillo. Los anuncios llegan a la página principal (decisión del dueño). Ubicación: Medellín y Valle de Aburrá. Idioma: español. Concordancia de frase y exacta. Palabras negativas: gratis pdf, trabajo, empleo, Bogotá, Cali, virtual (por definir). Se crea PAUSADA para que el dueño la revise antes de activarla.

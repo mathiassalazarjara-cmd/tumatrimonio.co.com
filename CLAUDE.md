@@ -9,3 +9,7 @@ Reglas:
 - Toda la web vive en `index.html`, en un solo archivo. No la separes en varios archivos.
 - Después de cada cambio: pruébala en escritorio y en celular, publícala en Vercel, verifica que quedó en vivo, haz commit y push, y agrega una línea a la bitácora de `PROYECTO.md`.
 - Habla con el dueño en español, con tono cercano y directo.
+- **Cómo le gusta trabajar al dueño:**
+  - Nunca publiques directo en el dominio. Primero crea una **versión de prueba** (deploy de Vercel sin `target`, desde GitHub) y dale un **link compartible** que abra sin iniciar sesión (`get_access_to_vercel_url`). Solo pasa a producción (`target: "production"`) cuando él diga **"publica"**.
+  - No le narres cada paso ni le muestres capturas o archivos: haz el trabajo y entrégale **solo el link** con una o dos líneas.
+- Los formularios de registro envían el WhatsApp al 321 739 6623 (`573217396623`). Todo lo demás usa el 300 442 74 28 (`573004427428`).
