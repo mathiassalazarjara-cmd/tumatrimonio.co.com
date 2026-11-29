@@ -52,7 +52,7 @@ G = [
   ('hora-loca','Hora loca y animación','Personajes, show y mucha alegría',U('1507608616759-54f48f0af0ee')),
  ]),
  ('foto','Foto y video',[
-  ('fotografia','Fotografía de bodas','Fotógrafos para cada momento',U('1591604466107-ec97de577aff')),
+  ('fotografia','Fotografía de bodas','Fotógrafos para cada momento',U('1591604466107-ec97de577aff'),'/fotografos'),
   ('video','Video y dron','Película de tu boda y tomas aéreas',U('1532712938310-34cb3982ef74')),
   ('cabina-fotos','Cabina de fotos','Fotos divertidas para tus invitados',U('1515934751635-c81c6bc9a2d8')),
  ]),

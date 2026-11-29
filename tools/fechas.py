@@ -217,7 +217,7 @@ footer img{{height:34px}}
   var WA='573004427428';
   if(/registro=ok/.test(location.search))document.getElementById('ok').classList.add('show');
   document.querySelectorAll('.p').forEach(function(c){{
-    c.querySelector('.ins').href='https://wa.me/'+WA+'?text='+encodeURIComponent('Hola, quiero inscribirme al cursillo prematrimonial en la '+c.dataset.n+'. ¿Me envían el enlace de inscripción?');
+    c.querySelector('.ins').href='https://wa.me/573217396623?text='+encodeURIComponent('Hola, quiero inscribirme al cursillo prematrimonial en la '+c.dataset.n+'. ¿Me envían el enlace de inscripción?');
   }});
 }})();
 </script>
