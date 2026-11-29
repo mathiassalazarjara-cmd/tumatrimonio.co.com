@@ -64,8 +64,8 @@ G = [
  ]),
  ('planeacion','Planeación y viaje',[
   ('wedding-planner','Wedding planner','Organización de principio a fin',W(img['couple'])),
-  ('luna-de-miel','Luna de miel y viajes','Destinos, planes y agencias',U('1544078751-58fee2d8a03b')),
-  ('hoteles','Hoteles para invitados','Alojamiento cerca de tu boda',W(img['beachBride'])),
+  ('luna-de-miel','Luna de miel y viajes','Destinos, planes y agencias',W(img['beachBride'])),
+  ('hoteles','Hoteles para invitados','Alojamiento cerca de tu boda',U('1537633552985-df8429e8048b')),
   ('coveñas','Bodas en la playa · Coveñas','Noviademar: tu boda frente al mar',W(img['shellBouquet']),'/#covenas'),
  ]),
 ]
