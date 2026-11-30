@@ -3,21 +3,21 @@
 #   python3 tools/fechas.py fechas-cursillos.html
 import html, sys
 
-MES = 'Noviembre 2026'   # título de la programación que se muestra
+MES = 'Febrero 2027'   # título de la programación que se muestra
 PARROQUIAS = [
     # (nombre, sector, foto Wix, [días], horario)
-    ('Parroquia Santa Gertrudis', 'Envigado', 'c27dd5_3c50549c7e21422aad3dc07b359c17b8~mv2.png', ['Sábado 28 de noviembre', 'Domingo 29 de noviembre'], '7:45 a. m. a 6:00 p. m.'),
-    ('Parroquia Nuestra Señora de Belén', 'Belén', 'c27dd5_3a2af4a10fcd41b1b34bff16055e5702~mv2.jpg', ['Sábado 14 de noviembre', 'Domingo 15 de noviembre'], '7:45 a. m. a 6:00 p. m.'),
-    ('Parroquia Nuestra Señora de Prado', 'Prado', 'c27dd5_38aa3de080c94e4294fc7456188401fb~mv2.png', ['Sábado 14 de noviembre', 'Sábado 21 de noviembre'], '7:45 a. m. a 6:00 p. m.'),
-    ('Parroquia Nuestra Señora del Carmen', 'San Javier', 'c27dd5_cab809db529f4940b264369bc9c1aba5~mv2.jpg', ['Sábado 21 de noviembre', 'Domingo 22 de noviembre'], '7:45 a. m. a 6:00 p. m.'),
-    ('Parroquia Nuestra Señora de los Dolores', 'Robledo', 'c27dd5_89ec765714ed4891867ae188dcf0ceaf~mv2.jpg', ['Domingo 22 de noviembre', 'Domingo 29 de noviembre'], '7:30 a. m. a 6:00 p. m.'),
-    ('Parroquia Nuestra Señora del Sagrado Corazón', 'Buenos Aires', 'c27dd5_825266dbf73442078fd6f3eb43d5b84e~mv2.jpg', ['Domingo 22 de noviembre', 'Domingo 29 de noviembre'], '7:45 a. m. a 6:00 p. m.'),
-    ('Parroquia Divino Maestro', 'Santa Mónica', 'c27dd5_62f96a54751844be877b9aff58e2edd6~mv2.jpg', ['Sábado 28 de noviembre', 'Domingo 29 de noviembre'], '7:30 a. m. a 6:00 p. m.'),
-    ('Parroquia Cristo Rey', 'Guayabal', 'c27dd5_ce65f4dae4b8456f90342d69e0daf4c4~mv2.png', ['Sábado 28 de noviembre', 'Domingo 29 de noviembre'], '7:45 a. m. a 6:00 p. m.'),
-    ('Parroquia San Judas Tadeo', 'Castilla', 'c27dd5_b5d888b680aa4be4b4f4c5701e6c8156~mv2.png', ['Sábado 28 de noviembre', 'Domingo 29 de noviembre'], '7:45 a. m. a 6:00 p. m.'),
-    ('Parroquia San Agustín', 'Castilla', 'c27dd5_ca0397ae6b90472fac553efdeb0405df~mv2.png', ['Sábado 28 de noviembre', 'Domingo 29 de noviembre'], '7:45 a. m. a 6:00 p. m.'),
-    ('Parroquia Nuestra Señora del Rosario', 'Bello', 'c27dd5_00ece37e4e6e4f7cb6b874c32326655c~mv2.png', ['Sábado 28 de noviembre', 'Domingo 29 de noviembre'], '7:45 a. m. a 6:00 p. m.'),
-    ('Parroquia Santa María de los Dolores', 'El Poblado', 'c27dd5_ef8b0cb1602940abb37fd15e99d6d497~mv2.png', ['Sábado 28 de noviembre', 'Domingo 29 de noviembre'], '7:45 a. m. a 6:00 p. m.'),
+    ('Parroquia Santa María de los Dolores', 'El Poblado', 'c27dd5_ef8b0cb1602940abb37fd15e99d6d497~mv2.png', ['Sábado 27 de febrero', 'Domingo 28 de febrero'], '7:45 a. m. a 6:00 p. m.'),
+    ('Parroquia Santa Gertrudis', 'Envigado', 'c27dd5_3c50549c7e21422aad3dc07b359c17b8~mv2.png', ['Fechas por definir'], '7:45 a. m. a 6:00 p. m.'),
+    ('Parroquia Nuestra Señora de Belén', 'Belén', 'c27dd5_3a2af4a10fcd41b1b34bff16055e5702~mv2.jpg', ['Fechas por definir'], '7:45 a. m. a 6:00 p. m.'),
+    ('Parroquia Nuestra Señora de Prado', 'Prado', 'c27dd5_38aa3de080c94e4294fc7456188401fb~mv2.png', ['Fechas por definir'], '7:45 a. m. a 6:00 p. m.'),
+    ('Parroquia Nuestra Señora del Carmen', 'San Javier', 'c27dd5_cab809db529f4940b264369bc9c1aba5~mv2.jpg', ['Fechas por definir'], '7:45 a. m. a 6:00 p. m.'),
+    ('Parroquia Nuestra Señora de los Dolores', 'Robledo', 'c27dd5_89ec765714ed4891867ae188dcf0ceaf~mv2.jpg', ['Fechas por definir'], '7:30 a. m. a 6:00 p. m.'),
+    ('Parroquia Nuestra Señora del Sagrado Corazón', 'Buenos Aires', 'c27dd5_825266dbf73442078fd6f3eb43d5b84e~mv2.jpg', ['Fechas por definir'], '7:45 a. m. a 6:00 p. m.'),
+    ('Parroquia Divino Maestro', 'Santa Mónica', 'c27dd5_62f96a54751844be877b9aff58e2edd6~mv2.jpg', ['Fechas por definir'], '7:30 a. m. a 6:00 p. m.'),
+    ('Parroquia Cristo Rey', 'Guayabal', 'c27dd5_ce65f4dae4b8456f90342d69e0daf4c4~mv2.png', ['Fechas por definir'], '7:45 a. m. a 6:00 p. m.'),
+    ('Parroquia San Judas Tadeo', 'Castilla', 'c27dd5_b5d888b680aa4be4b4f4c5701e6c8156~mv2.png', ['Fechas por definir'], '7:45 a. m. a 6:00 p. m.'),
+    ('Parroquia San Agustín', 'Castilla', 'c27dd5_ca0397ae6b90472fac553efdeb0405df~mv2.png', ['Fechas por definir'], '7:45 a. m. a 6:00 p. m.'),
+    ('Parroquia Nuestra Señora del Rosario', 'Bello', 'c27dd5_00ece37e4e6e4f7cb6b874c32326655c~mv2.png', ['Fechas por definir'], '7:45 a. m. a 6:00 p. m.'),
 ]
 DOCUMENTOS = [
     'Partidas de bautismo originales de los contrayentes, con una expedición no mayor a tres meses. Si la partida es de otra diócesis, debe estar autenticada por la diócesis respectiva.',
@@ -79,7 +79,7 @@ body{{font-family:var(--sans);color:var(--ink);background:var(--sand);line-heigh
 img{{display:block;max-width:100%}}
 a{{color:inherit;text-decoration:none}}
 .wrap{{width:min(1160px,100% - 40px);margin-inline:auto}}
-.btn{{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:13px 24px;border-radius:999px;font-weight:500;font-size:.9rem;transition:transform .3s,background .3s}}
+.btn{{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:13px 24px;border-radius:999px;font-weight:500;font-size:.9rem;white-space:nowrap;transition:transform .3s,background .3s}}
 .btn:hover{{transform:translateY(-2px)}}
 .btn-coral{{background:var(--coral);color:#fff;box-shadow:0 14px 30px -10px rgba(255,97,97,.75)}}
 .btn-coral:hover{{background:var(--coral-d)}}
