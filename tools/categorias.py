@@ -60,7 +60,7 @@ G = [
   ('invitaciones','Invitaciones y papelería','Tarjetas, sobres y señalética',W(img['invite'])),
   ('recordatorios','Recordatorios','Detalles para tus invitados',W(img['favors'])),
   ('bizcocho','Bizcocho de bodas','Ponqués de exhibición y repostería fina',W(img['cake']),'/bizcochos'),
-  ('transporte','Transporte y carros','Carros clásicos y transporte de invitados',U('1537633552985-df8429e8048b')),
+  ('transporte','Transporte y carros','Carros clásicos y transporte de invitados',U('1537633552985-df8429e8048b'),'/carros-antiguos'),
  ]),
  ('planeacion','Planeación y viaje',[
   ('wedding-planner','Wedding planner','Organización de principio a fin',W(img['couple'])),
