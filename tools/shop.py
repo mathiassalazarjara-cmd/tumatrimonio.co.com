@@ -9,39 +9,33 @@ import html, json, sys
 def WX(i, w=600, h=600):
     return f'https://static.wixstatic.com/media/{i}/v1/fill/w_{w},h_{h},al_c,q_80,enc_auto/p.jpg'
 
-CATEGORIAS = ['Accesorios de novia', 'Ceremonia', 'Brindis y fiesta', 'Recordatorios', 'Papelería']
+CATEGORIAS = ['Accesorios de novia', 'Ceremonia', 'Salida de la iglesia', 'Recordatorios', 'Decoración']
+F = '/img/shop/'   # fotos del dueño, guardadas en img/shop/
 PRODUCTOS = [
-    {'id': 'tiara-murano', 'nombre': 'Tiara de cristal de Murano', 'categoria': 'Accesorios de novia', 'precio': 0,
-     'descripcion': 'Tiara de cristales de Murano en hilo dorado.', 'nuevo': True},
-    {'id': 'velo', 'nombre': 'Velo de novia', 'categoria': 'Accesorios de novia', 'precio': 0,
-     'descripcion': 'Velo en tul con borde fino, largo a elección.'},
-    {'id': 'liga', 'nombre': 'Liga de novia', 'categoria': 'Accesorios de novia', 'precio': 0,
-     'descripcion': 'Liga en encaje con detalle en satín.'},
-    {'id': 'ramo', 'nombre': 'Ramo de novia', 'categoria': 'Accesorios de novia', 'precio': 0,
-     'descripcion': 'Ramo de flores naturales al gusto de la novia.', 'foto': WX('c27dd5_7d8bb918c6e44fc0a9342774b46e130c~mv2.jpg')},
-    {'id': 'cojin-anillos', 'nombre': 'Cojín para los anillos', 'categoria': 'Ceremonia', 'precio': 0,
-     'descripcion': 'Cojín en satín y encaje para llevar los anillos al altar.', 'foto': WX('c27dd5_4fda063cae1a4315815bd9af4793473c~mv2.jpg')},
+    {'id': 'ligas', 'nombre': 'Ligas de novia', 'categoria': 'Accesorios de novia', 'precio': 0,
+     'descripcion': 'Juego de ligas en encaje marfil con flores de chifón y perlas.', 'foto': F + 'ligas.jpg'},
     {'id': 'arras', 'nombre': 'Arras matrimoniales', 'categoria': 'Ceremonia', 'precio': 0,
-     'descripcion': '13 monedas con su cofre, para la ceremonia en la iglesia.'},
-    {'id': 'lazo', 'nombre': 'Lazo de ceremonia', 'categoria': 'Ceremonia', 'precio': 0,
-     'descripcion': 'Lazo matrimonial para la bendición de los novios.'},
-    {'id': 'mariposas', 'nombre': 'Mariposas para la salida', 'categoria': 'Ceremonia', 'precio': 0,
-     'descripcion': 'Mariposas para la salida de la iglesia.'},
-    {'id': 'copas', 'nombre': 'Copas de brindis', 'categoria': 'Brindis y fiesta', 'precio': 0,
-     'descripcion': 'Par de copas para el brindis de los novios.', 'foto': WX('c27dd5_1517617e6a9a47d697eec98c5ff77b67~mv2.jpg')},
-    {'id': 'velas', 'nombre': 'Velas decorativas', 'categoria': 'Brindis y fiesta', 'precio': 0,
-     'descripcion': 'Velas para mesas y centros de mesa.', 'foto': WX('c27dd5_ed82606c0e5e4f848a3ba458a0580430~mv2.png')},
-    {'id': 'recordatorios', 'nombre': 'Recordatorios para invitados', 'categoria': 'Recordatorios', 'precio': 0,
-     'descripcion': 'Detalles personalizados con los nombres y la fecha.', 'foto': WX('nsplsh_08488aa831924a7ca0d60eb37cc0364f~mv2.jpg')},
-    {'id': 'invitaciones', 'nombre': 'Invitaciones de boda', 'categoria': 'Papelería', 'precio': 0,
-     'descripcion': 'Invitaciones impresas o digitales con tu diseño.', 'foto': WX('c27dd5_22dc5387ee8b441b8e9ffda7ba80a723~mv2.png')},
-    {'id': 'libro-firmas', 'nombre': 'Libro de firmas', 'categoria': 'Papelería', 'precio': 0,
-     'descripcion': 'Para que tus invitados te dejen sus mejores deseos.'},
+     'descripcion': 'Monedas plateadas con su bolsita de organza, para la ceremonia en la iglesia.',
+     'foto': F + 'arras.jpg', 'foto2': F + 'arras-2.jpg'},
+    {'id': 'mariposas', 'nombre': 'Mariposas para la salida', 'categoria': 'Salida de la iglesia', 'precio': 0,
+     'descripcion': 'Mariposas de papel en bolsitas de tul con cinta y mariposa dorada.', 'foto': F + 'mariposas.jpg'},
+    {'id': 'varitas', 'nombre': 'Varitas con cintas', 'categoria': 'Salida de la iglesia', 'precio': 0,
+     'descripcion': 'Varitas de madera con cintas de satín y encaje blanco, con cascabel.', 'foto': F + 'varitas.jpg'},
+    {'id': 'campanas', 'nombre': 'Campanitas doradas', 'categoria': 'Salida de la iglesia', 'precio': 0,
+     'descripcion': 'Campanitas metálicas doradas en varios tamaños, para la salida o la decoración.',
+     'foto': F + 'campanas.jpg', 'foto2': F + 'campanas-2.jpg'},
+    {'id': 'abanicos', 'nombre': 'Abanicos de madera', 'categoria': 'Recordatorios', 'precio': 0,
+     'descripcion': 'Abanicos calados en madera, un recordatorio útil y elegante para tus invitados.',
+     'foto': F + 'abanicos.jpg', 'foto2': F + 'abanicos-2.jpg'},
+    {'id': 'munequitos', 'nombre': 'Muñequitos para el bizcocho', 'categoria': 'Decoración', 'precio': 0,
+     'descripcion': 'Figuras de los novios hechas a mano para la parte de arriba del bizcocho.', 'foto': F + 'munequitos-bizcocho.jpg'},
+    {'id': 'columpio', 'nombre': 'Columpio decorado', 'categoria': 'Decoración', 'precio': 0,
+     'descripcion': 'Columpio con cojín rosado y guirnaldas de rosas, ideal para las fotos.', 'foto': F + 'columpio.jpg'},
 ]
 
 WA_TM = '573217396623'
 LOGO = 'https://static.wixstatic.com/media/c27dd5_adde11f06ec845d092e74f43e8acc02e~mv2.png/v1/crop/x_1700,y_1420,w_3050,h_505/fill/w_600,h_99,al_c,q_95,enc_auto/logo.png'
-HERO = WX('c27dd5_747c2b30850c45fc8952a4f86298d3d6~mv2.png', 1000, 1100)
+HERO = '/img/shop/abanicos-2.jpg'
 e = html.escape
 
 def precio(p):
@@ -51,6 +45,8 @@ ICONO = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width
 
 def card(p):
     foto = f'<img src="{e(p["foto"])}" alt="{e(p["nombre"])}" loading="lazy">' if p.get('foto') else f'<div class="ph">{ICONO}</div>'
+    if p.get('foto2'):
+        foto += f'<img class="alt" src="{e(p["foto2"])}" alt="" loading="lazy">'
     nuevo = '<span class="new">Nuevo</span>' if p.get('nuevo') else ''
     return f'''      <article class="p" data-cat="{e(p['categoria'])}">
         <div class="cov">{foto}{nuevo}</div>
@@ -73,11 +69,11 @@ page = f'''<!doctype html>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Novias Shop · Todo para tu boda en Medellín · tu Matrimonio</title>
-<meta name="description" content="Novias Shop de tu Matrimonio: tiaras, velos, ligas, arras, cojín de anillos, copas de brindis, recordatorios e invitaciones. Haz tu pedido por WhatsApp en Medellín.">
+<meta name="description" content="Novias Shop de tu Matrimonio: ligas, arras, mariposas y varitas para la salida, campanitas, abanicos, muñequitos para el bizcocho y columpio decorado. Haz tu pedido por WhatsApp en Medellín.">
 <meta name="theme-color" content="#ff6161">
 <link rel="canonical" href="https://www.tumatrimonio.com.co/novias-shop">
 <meta property="og:title" content="Novias Shop · tu Matrimonio">
-<meta property="og:image" content="{HERO}">
+<meta property="og:image" content="https://www.tumatrimonio.com.co{HERO}">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Cpath d='M50 86C22 64 8 46 16 27 24 10 44 12 50 30 56 12 76 10 84 27 92 46 78 64 50 86Z' fill='none' stroke='%23ff6161' stroke-width='7' stroke-linejoin='round'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -180,6 +176,8 @@ footer img{{height:34px}}
 .p:hover{{transform:translateY(-5px);box-shadow:var(--shadow)}}
 .p .cov{{position:relative;aspect-ratio:1;background:var(--taupe-l);overflow:hidden}}
 .p .cov img{{width:100%;height:100%;object-fit:cover}}
+.p .cov img.alt{{position:absolute;inset:0;opacity:0;transition:opacity .45s}}
+@media (hover:hover){{.p:hover .cov img.alt{{opacity:1}}}}
 .p .cov .ph{{width:100%;height:100%;display:grid;place-items:center;color:var(--coral);background:linear-gradient(135deg,#fff6f4,#ece8e2)}}
 .p .cov .ph svg{{width:64px;height:64px;opacity:.8}}
 .p .new{{position:absolute;left:12px;top:12px;background:var(--coral);color:#fff;font-family:var(--title);font-size:.66rem;letter-spacing:.16em;text-transform:uppercase;padding:5px 12px;border-radius:999px}}
@@ -242,12 +240,12 @@ footer img{{height:34px}}
 </header>
 
 <section class="hero">
-  <img src="{HERO}" alt="Novia con su vestido" fetchpriority="high">
+  <img src="{HERO}" alt="Abanico de madera para recordatorios de boda" fetchpriority="high">
   <div class="wrap">
     <div class="cp">
       <div class="eyebrow">Tienda · tu Matrimonio</div>
       <h1>Novias <span>Shop</span></h1>
-      <p>Todo lo que necesitas para tu gran día en un solo lugar: accesorios de novia, detalles para la ceremonia, el brindis, recordatorios e invitaciones. Arma tu pedido y envíalo por WhatsApp.</p>
+      <p>Todo lo que necesitas para tu gran día en un solo lugar: accesorios de novia, detalles para la ceremonia y la salida de la iglesia, recordatorios y decoración. Arma tu pedido y envíalo por WhatsApp.</p>
       <div class="acts"><a href="#productos" class="btn btn-coral">Ver productos</a><a href="#como" class="btn btn-line">Cómo comprar</a></div>
     </div>
   </div>
