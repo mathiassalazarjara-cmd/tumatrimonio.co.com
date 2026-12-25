@@ -128,3 +128,4 @@ Si GitHub no está disponible, Vercel guarda el código de cada despliegue: se p
 - **2026-12-25:** publicado en el dominio por pedido del dueño: portada solo con "Medellín". Verificado con sha1.
 - **2026-12-25:** nueva página `/novias-shop` (generador `tools/shop.py`) con carrito y pedido por WhatsApp; "Novias Shop" en el menú de la portada (menú un poco más compacto en pantallas medianas). En la rama `pruebas`.
 - **2026-12-25:** Novias Shop con los 8 productos reales y las fotos que envió el dueño (en `img/shop/`, reducidas a 900 px); se quitaron los productos de ejemplo. Sin precios todavía. En la rama `pruebas`.
+- **2026-12-25:** portada: nueva sección destacada "Novias Shop" (tienda propia) justo después de la franja, con 4 fotos de productos y botón "Comprar en Novias Shop"; "Novias Shop" en coral en el menú. En la rama `pruebas`.
