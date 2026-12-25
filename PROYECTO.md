@@ -124,3 +124,4 @@ Si GitHub no está disponible, Vercel guarda el código de cada despliegue: se p
 - **2026-12-24:** portada: arriba del título dice "Medellín · Bodas en la playa Coveñas" (Coveñas lleva a la sección de playa). El título de la pestaña también menciona Coveñas. En la rama `pruebas`.
 - **2026-12-24:** publicado en www.tumatrimonio.com.co por pedido del dueño (`pruebas` unida a `main`): /bizcochos, /carros-antiguos, portada con "Medellín · Bodas en la playa Coveñas" y las fechas de febrero 2027 del cursillo. Verificado con sha1.
 - **2026-12-25:** portada: se quitó "Bodas en la playa Coveñas"; arriba del título queda solo "Medellín", más grande. El título de la pestaña vuelve al anterior. En la rama `pruebas`.
+- **2026-12-25:** publicado en el dominio por pedido del dueño: portada solo con "Medellín". Verificado con sha1.
